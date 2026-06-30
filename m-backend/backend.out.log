@@ -1,0 +1,2 @@
+[memory-backend] REST/Gate listening on http://0.0.0.0:4000
+[memory-backend] VNC/WS listening on http://0.0.0.0:9000
